@@ -4,8 +4,8 @@ export const pool = new Pool({
     user: 'postgres',
     host: 'localhost',
     database: 'usuarios',
-    password: '09069088',
-    port: 5432,
+    password: '123456',
+    port: 5433, // verifique a porta correta do seu banco de dados
 });
 
 async function query(sql: string, params?: any[]) {
